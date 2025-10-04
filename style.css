@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(205, 232, 255);
+}
+header{
+    background-color:rgb(222, 222, 222);
+    text-align:center;
+}
+footer{
+    text-align: center;
+}
+h1{
+    font-size:40px;
+}
+
+#musicSection{
+    background-color: rgb(218, 255, 195);
+}
+
+#videoSection{
+    background-color: rgb(218, 255, 195);
+}
